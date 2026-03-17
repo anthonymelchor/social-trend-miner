@@ -1,0 +1,38 @@
+[
+  {
+    "platform": "youtube",
+    "title": "How to Scale your Marketing Agency (Premium Strategy)",
+    "url": "https://youtube.com/watch?v=placeholder1",
+    "views": 150230,
+    "date": "2026-03-15",
+    "viral_score": 92,
+    "ai_analysis": {
+      "hook": "El secreto no es vender más, es cobrar más por el mismo resultado.",
+      "tags": ["marketing", "agencia", "negocios", "high-ticket"]
+    }
+  },
+  {
+    "platform": "tiktok",
+    "title": "3 Habits of successful founders #business",
+    "url": "https://tiktok.com/@user/video/placeholder2",
+    "views": 890000,
+    "date": "2026-03-16",
+    "viral_score": 88,
+    "ai_analysis": {
+      "hook": "Si quieres ser millonario antes de los 30, deja de hacer esto hoy.",
+      "tags": ["mindset", "success", "entrepreneur"]
+    }
+  },
+  {
+    "platform": "instagram",
+    "title": "Creative Hooks for Ad Campaigns 2026",
+    "url": "https://instagram.com/reels/placeholder3",
+    "views": 45000,
+    "date": "2026-03-17",
+    "viral_score": 75,
+    "ai_analysis": {
+      "hook": "Tus anuncios fallan porque ignoras este principio de psicología básica.",
+      "tags": ["ads", "marketing", "creativity"]
+    }
+  }
+]

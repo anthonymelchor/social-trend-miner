@@ -1,0 +1,43 @@
+name: Viral Hunter Automation
+
+on:
+  schedule:
+    - cron: '0 */6 * * *' # Every 6 hours
+  workflow_dispatch: # Manual trigger
+
+jobs:
+  hunt:
+    runs-on: ubuntu-latest
+    
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v3
+        with:
+          persist-credentials: true
+
+      - name: Set up Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.9'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: YouTube Mining
+        run: python youtube_miner.py
+
+      - name: Social Media Mining (TikTok/Insta)
+        run: python social_miner.py
+
+      - name: AI Trend Analysis
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python analyzer.py
+
+      - name: Commit and Push Results
+        run: |
+          git config --global user.name 'ViralBot'
+          git config --global user.email 'viralbot@users.noreply.github.com'
+          git add dashboard/public/data/gold_reports.json
+          git commit -m "Auto-update: New viral trends detected" || echo "No changes to commit"
+          git push
